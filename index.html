@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piyush Dhar Dwivedi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Chakra+Petch:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>PIYUSH DHAR DWIVEDI</h1>
+  <p>Player 1: B.Tech IT, First Year</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am Piyush Dhar Dwivedi, a first year B.Tech (IT) student at KIET University. I am interested in IoT, web development and knowing about my culture.</p>
+    <div id="more" hidden>
+      <h3>Side Quests (Hobbies)</h3>
+      <div class="tags"><span>Chess</span><span>Badminton</span><span>Handball</span></div>
+    </div>
+    <button type="button" id="moreBtn">Show Hobbies</button>
+  </section>
+
+  <section id="education">
+    <h2>Education Levels</h2>
+    <div class="grid">
+      <div class="card"><h3>Level 1</h3><p><b>Class 10</b><br>NJMS School<br>Passed: 2024<br>Score: 88.2%</p></div>
+      <div class="card"><h3>Level 2</h3><p><b>Class 12</b><br>NJMS School<br>Passed: 2026<br>Score: 82%</p></div>
+      <div class="card"><h3>Level 3</h3><p><b>B.Tech in IT</b><br>KIET University<br>First Year<br>Status: Now playing</p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills Unlocking</h2>
+    <p>Languages I am currently learning:</p>
+    <div class="tags"><span>C</span><span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+  </section>
+
+  <section id="projects">
+    <h2>IoT Quests</h2>
+    <div class="grid">
+      <div class="card"><h3>Smart Dustbin</h3><p>An ultrasonic sensor opens the lid automatically. LEDs show the fill level, and a buzzer alerts when it goes above the set level.</p></div>
+      <div class="card"><h3>Smart Parking</h3><p>A parking system that shows the number of remaining slots on an LCD.</p></div>
+      <div class="card"><h3>Smart Noise Detector</h3><p>A device that detects noise.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/piyush-dhar-dwivedi-6042b7422/" target="_blank" rel="noopener">piyush-dhar-dwivedi</a><br>
+       GitHub: <a href="https://github.com/Piyushdhardwivedi" target="_blank" rel="noopener">Piyushdhardwivedi</a><br>
+       LeetCode: <a href="https://leetcode.com/u/Piyush_Dhar_Dwivedi/" target="_blank" rel="noopener">Piyush_Dhar_Dwivedi</a></p>
+    <form id="form" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name">
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <label for="message">Message</label>
+      <textarea id="message" rows="4"></textarea>
+      <button type="submit">Submit</button>
+      <p id="result" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>&copy; 2026 Piyush Dhar Dwivedi</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
